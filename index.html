@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abd Alrahman Saber — Graphic Designer | Social Media &amp; Branding</title>
+  <meta
+    name="description"
+    content="Portfolio of Abd Alrahman Saber, a Graphic Designer from Assiut, Egypt with 4+ years of freelance experience in social media design, branding, advertising creatives, and print."
+  />
+  <meta property="og:title" content="Abd Alrahman Saber — Graphic Designer" />
+  <meta
+    property="og:description"
+    content="Social Media Design, Branding, Advertising Creatives &amp; Print. 4+ years experience, 10+ brands, 25+ designs/month."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/behance/saqy-coffee.jpg" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141413'/%3E%3Ccircle cx='49' cy='15' r='7' fill='%23D44820'/%3E%3Ctext x='27' y='44' font-family='Arial,sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%23F4F1EC'%3EAS%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Prevent flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("as_theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Subtle cursor dot (desktop only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Abd Alrahman Saber Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" data-i18n="brandName">Abd Alrahman Saber</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#experience" data-i18n="navExperience">Experience</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="icon-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Toggle dark mode"
+        >
+          <span class="theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+          ع
+        </button>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="#work" data-i18n="navWork">Work</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#experience" data-i18n="navExperience">Experience</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta">
+          <span class="availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Available for freelance &amp; full-time roles</span>
+          </span>
+          <span class="location" data-i18n="heroLocation">Assiut, Egypt — Working remotely worldwide</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n-html="heroTitle">
+          Crafting <em>social visuals</em> &amp;<br />
+          identities built to stand out.
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-desc" data-i18n="heroDesc">
+            Graphic Designer with 4+ years of freelance experience creating social media campaigns, advertising creatives, branding, and print materials for 10+ brands—producing 25+ designs every month.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary" data-i18n="heroCtaWork">View Selected Work</a>
+            <a
+              href="assets/Abd-Alrahman-Saber-CV.pdf"
+              download="Abd-Alrahman-Saber-CV.pdf"
+              class="btn btn-ghost"
+              data-i18n="heroCtaCv"
+            >
+              Download CV ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Featured Showcase -->
+        <div class="hero-showcase reveal">
+          <div class="hero-image-wrap">
+            <img
+              src="assets/behance/saqy-coffee.jpg"
+              alt="SAQY — Specialty Coffee Branding & Packaging Design by Abd Alrahman Saber"
+            />
+          </div>
+          <div class="hero-showcase-caption">
+            <span data-i18n="heroFeaturedLabel">Featured — SAQY (Specialty Coffee Branding &amp; Packaging, 2026)</span>
+            <div class="caption-actions">
+              <button class="caption-link" type="button" data-open-project="0" data-i18n="heroViewCase">
+                View Case Study →
+              </button>
+              <a
+                class="caption-link muted-link"
+                href="https://www.behance.net/gallery/257742707/SAQY-Specialty-Coffee-Branding-Packaging-Design"
+                target="_blank"
+                rel="noreferrer"
+                data-i18n="behanceOpen"
+              >
+                Behance ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Portfolio Section -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="workEyebrow">Selected Work</span>
+            <h2 class="section-title" data-i18n="workTitle">Recent Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" data-i18n="filterAll">All</button>
+            <button class="filter-btn" type="button" data-filter="social" data-i18n="filterSocial">Social Media</button>
+            <button class="filter-btn" type="button" data-filter="branding" data-i18n="filterBranding">Branding &amp; Packaging</button>
+            <button class="filter-btn" type="button" data-filter="print" data-i18n="filterPrint">Print &amp; Editorial</button>
+            <button class="filter-btn" type="button" data-filter="posters" data-i18n="filterPosters">Posters &amp; Thumbnails</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="work-footer reveal">
+          <a
+            href="https://www.behance.net/abdelsaper"
+            target="_blank"
+            rel="noreferrer"
+            class="btn btn-ghost"
+            data-i18n="viewAllBehance"
+          >
+            Explore all 36+ projects on Behance ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="servicesEyebrow">Capabilities</span>
+            <h2 class="section-title" data-i18n="servicesTitle">How I can help</h2>
+          </div>
+          <p class="section-sub" data-i18n="servicesSub">
+            From scroll-stopping campaign visuals to print-ready brand collateral delivered on deadline.
+          </p>
+        </div>
+
+        <div class="services-list" id="servicesList">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="expEyebrow">Background</span>
+            <h2 class="section-title" data-i18n="expTitle">Experience &amp; Education</h2>
+          </div>
+          <a
+            href="assets/Abd-Alrahman-Saber-CV.pdf"
+            download="Abd-Alrahman-Saber-CV.pdf"
+            class="btn btn-ghost"
+            data-i18n="downloadCvShort"
+          >
+            Download CV (PDF) ↓
+          </a>
+        </div>
+
+        <div class="timeline" id="experienceList">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="education-block reveal visible">
+          <span class="eyebrow" data-i18n="eduEyebrow">Education</span>
+          <div class="edu-grid" id="educationList">
+            <!-- Rendered dynamically by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="profile-card reveal">
+          <div class="profile-top">
+            <img
+              src="assets/behance/avatar.jpg"
+              alt="Portrait of Abd Alrahman Saber"
+              class="profile-avatar"
+              width="128"
+              height="128"
+            />
+            <div>
+              <h3 class="profile-name" data-i18n="brandName">Abd Alrahman Saber</h3>
+              <p class="profile-role" data-i18n="profileRole">Graphic Designer · IT Student</p>
+              <p class="profile-loc" data-i18n="profileLoc">Assiut, Egypt</p>
+            </div>
+          </div>
+
+          <div class="profile-meta-list">
+            <div class="meta-group">
+              <span class="meta-label" data-i18n="toolsLabel">Core Tools</span>
+              <div class="chip-list">
+                <span class="chip">Adobe Photoshop · Advanced</span>
+                <span class="chip">Adobe Illustrator · Advanced</span>
+                <span class="chip">Canva · Advanced</span>
+              </div>
+            </div>
+
+            <div class="meta-group">
+              <span class="meta-label" data-i18n="techLabel">Additional Tech &amp; Languages</span>
+              <div class="chip-list">
+                <span class="chip subtle">Python / AI Tools (Basic)</span>
+                <span class="chip subtle">Git/GitHub (Basic)</span>
+                <span class="chip subtle" data-i18n="langAr">Arabic: Native</span>
+                <span class="chip subtle" data-i18n="langEn">English: B1 (Intermediate)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow" data-i18n="aboutEyebrow">About</span>
+          <h2 class="section-title" data-i18n="aboutTitle">Turning ideas into clear, high-impact visuals.</h2>
+          <p class="about-text" data-i18n="aboutP1">
+            I’m Abd Alrahman Saber, a graphic designer from Egypt specializing in social media design, advertising creatives, branding, and print-ready production. Over the past 4+ years I’ve worked remotely and inside an advertising agency—helping 10+ brands stay sharp and consistent across digital and print.
+          </p>
+          <p class="about-text" data-i18n="aboutP2">
+            Alongside design, I’m an Information Technology student at New Asyut Technological University, combining visual craft with curiosity for AI and modern digital tools.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-num">4+</span>
+              <span class="stat-label" data-i18n="statYears">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">10+</span>
+              <span class="stat-label" data-i18n="statBrands">Brands Served</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">25+</span>
+              <span class="stat-label" data-i18n="statMonthly">Designs / Month</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <span class="eyebrow" data-i18n="contactEyebrow">Contact</span>
+          <h2 class="contact-heading" data-i18n-html="contactHeading">
+            Have a project in mind?<br />Let’s build something sharp.
+          </h2>
+          <p class="contact-note" data-i18n="contactNote">
+            Available for freelance projects, monthly social media retainers, and remote part-time or full-time roles. Reach out directly or send a brief below.
+          </p>
+
+          <div class="direct-contacts">
+            <div class="contact-action-row">
+              <a
+                href="https://wa.me/201097345021?text=Hi%20Abd%20Alrahman%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+                target="_blank"
+                rel="noreferrer"
+                class="contact-pill whatsapp-pill"
+              >
+                <span class="pill-tag" data-i18n="waLabel">WhatsApp</span>
+                <span class="pill-value" dir="ltr">+20 109 734 5021</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="contact-action-row email-row">
+              <a href="mailto:abdelrahmansaper0@gmail.com" class="contact-pill">
+                <span class="pill-tag" data-i18n="emailTag">Email</span>
+                <span class="pill-value" dir="ltr">abdelrahmansaper0@gmail.com</span>
+              </a>
+              <button
+                type="button"
+                class="copy-btn-inline"
+                id="copyEmailBtn"
+                data-email="abdelrahmansaper0@gmail.com"
+                data-i18n="copyBtn"
+              >
+                Copy
+              </button>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.behance.net/abdelsaper" target="_blank" rel="noreferrer">Behance ↗</a>
+            <a href="https://www.linkedin.com/in/abd-alrahman-saber-22076a318/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/ask_me_about_your_design/" target="_blank" rel="noreferrer">Instagram ↗</a>
+            <a href="assets/Abd-Alrahman-Saber-CV.pdf" download="Abd-Alrahman-Saber-CV.pdf" data-i18n="socialCv">CV PDF ↓</a>
+          </div>
+        </div>
+
+        <form
+          class="contact-form reveal"
+          id="contactForm"
+          action="https://formsubmit.co/ajax/abdelrahmansaper0@gmail.com"
+          method="POST"
+          novalidate
+        >
+          <!-- FormSubmit config -->
+          <input type="hidden" name="_subject" value="New Portfolio Inquiry — Abd Alrahman Saber" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" />
+
+          <div class="form-row">
+            <label for="nameInput" data-i18n="formName">Name</label>
+            <input type="text" id="nameInput" name="name" required placeholder="Your name" />
+          </div>
+
+          <div class="form-row">
+            <label for="emailInput" data-i18n="formEmail">Email</label>
+            <input type="email" id="emailInput" name="email" required placeholder="you@example.com" />
+          </div>
+
+          <div class="form-row">
+            <label for="serviceSelect" data-i18n="formService">Project type</label>
+            <select id="serviceSelect" name="service">
+              <option value="Social Media Design" data-i18n="optSocial">Social Media Design / Campaign</option>
+              <option value="Brand Identity & Logo" data-i18n="optBranding">Branding &amp; Logo Design</option>
+              <option value="Packaging & Print" data-i18n="optPrint">Packaging / Print Design</option>
+              <option value="Full-time / Retainer" data-i18n="optRetainer">Monthly Retainer / Job Opportunity</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="messageInput" data-i18n="formMessage">Project brief</label>
+            <textarea
+              id="messageInput"
+              name="message"
+              rows="4"
+              required
+              placeholder="Tell me briefly about your brand, deliverables, and timeline..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn" data-i18n="formSubmit">
+            Send Message
+          </button>
+
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          <p class="form-note" data-i18n="formNote">
+            Messages go directly to abdelrahmansaper0@gmail.com (powered by FormSubmit).
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy">© 2026 Abd Alrahman Saber. All rights reserved.</span>
+      <span class="footer-note" data-i18n="footerNote">Graphic Designer · Assiut, Egypt</span>
+      <a href="#top" class="back-top" data-i18n="backToTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Lightbox Modal -->
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-sheet">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">✕</button>
+
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span class="modal-cat" id="modalCat"></span>
+          <span class="modal-year" id="modalYear"></span>
+        </div>
+
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <div class="modal-specs">
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="modalClient">Client / Brand</span>
+            <span class="spec-value" id="modalClient"></span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="modalTools">Tools &amp; Role</span>
+            <span class="spec-value" id="modalRole"></span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label" data-i18n="modalPalette">Color Palette</span>
+            <div class="swatches" id="modalSwatches"></div>
+          </div>
+        </div>
+
+        <div class="modal-actions-row">
+          <a
+            id="modalBehanceLink"
+            href="https://www.behance.net/abdelsaper"
+            target="_blank"
+            rel="noreferrer"
+            class="btn btn-primary"
+            data-i18n="modalBehance"
+          >
+            View Full Project on Behance ↗
+          </a>
+
+          <div class="modal-nav-pair">
+            <button type="button" class="btn btn-ghost" id="modalPrev" data-i18n="modalPrev">Previous</button>
+            <button type="button" class="btn btn-ghost" id="modalNext" data-i18n="modalNext">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
